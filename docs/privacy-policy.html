@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PinSaver Video Downloader | MdevApp</title>
+  <style>
+    :root {
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --subtle: #f4f4f5;
+      --border: #e4e4e7;
+      --text: #18181b;
+      --muted: #52525b;
+      --primary: #dc2626;
+      --primary-soft: #fef2f2;
+      --primary-text: #b91c1c;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111113;
+        --surface: #1b1b1f;
+        --subtle: #27272a;
+        --border: #323238;
+        --text: #fafafa;
+        --muted: #a1a1aa;
+        --primary: #ef4444;
+        --primary-soft: rgba(239, 68, 68, 0.16);
+        --primary-text: #fca5a5;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 28px 16px 56px;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 15px;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .brand span { color: var(--primary); }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-btn.active { background: var(--primary); color: #ffffff; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 32px 26px;
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .pill {
+      background: var(--primary-soft);
+      color: var(--primary-text);
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    h1 { font-size: 28px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 10px; }
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      margin-top: 26px;
+      margin-bottom: 10px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+    p { font-size: 14.5px; color: var(--muted); margin-bottom: 12px; }
+    ul { margin: 8px 0 14px 20px; color: var(--muted); font-size: 14.5px; }
+    li { margin-bottom: 7px; }
+    strong { color: var(--text); }
+    code {
+      background: var(--subtle);
+      color: var(--text);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+    a { color: var(--primary-text); }
+    .callout {
+      background: var(--subtle);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .nav-footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 22px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <a class="brand" href="./index.html">PinSaver <span>·</span> MdevApp</a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button class="lang-btn active" id="btn-en" onclick="setLang('en')">English</button>
+        <button class="lang-btn" id="btn-vi" onclick="setLang('vi')">Tiếng Việt</button>
+      </div>
+    </div>
+
+    <!-- ENGLISH VERSION -->
+    <article class="card" id="content-en">
+      <div class="meta">
+        <span class="pill">MdevApp</span>
+        <span>App: PinSaver Video Downloader</span>
+        <span>Effective Date: November 26, 2026</span>
+      </div>
+      <h1>Privacy Policy</h1>
+      <p>
+        This Privacy Policy explains how <strong>MdevApp</strong> ("we", "our", or "us") handles information when you use
+        the mobile application <strong>PinSaver Video Downloader</strong> (the "App"). We are committed to protecting your
+        privacy and keeping data collection to an absolute minimum.
+      </p>
+
+      <div class="callout">
+        <strong>Summary:</strong> PinSaver Video Downloader does not require an account, does not collect personal data on our
+        servers, and saves downloaded media directly to your device.
+      </div>
+
+      <h2>1. Information We Do Not Collect</h2>
+      <p>We do <strong>not</strong> require you to register or sign in to use the App. MdevApp does not collect, store, or sell:</p>
+      <ul>
+        <li>Personally identifiable information (such as your name, email address, phone number, or home address);</li>
+        <li>Your social media credentials or login cookies;</li>
+        <li>The URLs you paste or share into the App, or the videos and photos you download (all processing happens directly on your device).</li>
+      </ul>
+
+      <h2>2. On-Device Data &amp; Storage</h2>
+      <p>To make the App function properly, the following data is stored <strong>locally on your device only</strong> and is never transmitted to MdevApp servers:</p>
+      <ul>
+        <li><strong>App Preferences:</strong> Selected display language, theme mode (Light/Dark/System), and local download counter used for app interface state.</li>
+        <li><strong>Downloaded Media:</strong> Videos and photos you choose to save are stored in your device's standard media library (<code>Movies/PinSaver</code> and <code>Pictures/PinSaver</code>) via Android MediaStore.</li>
+        <li><strong>Temporary Cache:</strong> Thumbnail previews and temporary download metadata stored in the App's cache folder, which you can clear at any time in <em>Settings &rarr; Clear cache</em>.</li>
+      </ul>
+
+      <h2>3. Device Permissions We Use</h2>
+      <p>The App requests only the minimum Android permissions needed for its core features:</p>
+      <ul>
+        <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Required to fetch public media URLs you submit and download video or image files.</li>
+        <li><code>POST_NOTIFICATIONS</code> (Android 13+): Optional permission to display download progress and completion notifications.</li>
+        <li><code>FOREGROUND_SERVICE</code> &amp; <code>FOREGROUND_SERVICE_DATA_SYNC</code>: Allows active media downloads to continue reliably in the background if you switch apps or turn off the screen.</li>
+        <li><code>WRITE_EXTERNAL_STORAGE</code> (Android 9 and lower only): Required on older Android versions to save media files into your public Movies and Pictures directories.</li>
+      </ul>
+      <p>
+        <strong>Clipboard &amp; Share Sheet:</strong> The App reads your clipboard <em>only</em> when you explicitly tap the
+        <strong>Paste</strong> button. Shared text is processed only when you intentionally select PinSaver from the Android
+        Share menu.
+      </p>
+
+      <h2>4. In-App Purchases &amp; Third-Party Services</h2>
+      <p>
+        If you choose to subscribe to <strong>PinSaver PRO</strong>, payments and billing are processed exclusively by
+        <strong>Google Play Billing</strong>. MdevApp does not receive, process, or store your payment card or financial details.
+        We only receive anonymized purchase status tokens from Google Play to unlock PRO features on your device.
+      </p>
+      <p>
+        Please review Google's privacy practices at:
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>.
+      </p>
+      <p>
+        When you paste a URL from a third-party website, your device connects directly to that website's servers to retrieve
+        the requested media. MdevApp does not control and is not responsible for the privacy practices of third-party websites.
+      </p>
+
+      <h2>5. Data Security &amp; Retention</h2>
+      <p>
+        Because MdevApp does not operate backend servers storing your personal data or media history, all app data remains under
+        your direct control on your device. You may delete cached data via <em>Settings &rarr; Clear cache</em>, delete saved media
+        directly in the App's <em>Downloads</em> tab or your device Gallery, or remove all local preferences by uninstalling the App.
+      </p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        PinSaver Video Downloader is not directed to children under the age of 13 (or the applicable age of digital consent in
+        your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided
+        us with personal information via email, please contact us so we can delete it promptly.
+      </p>
+
+      <h2>7. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect app updates or legal requirements. Any changes will be
+        posted on this page with an updated Effective Date. Continued use of the App after changes take effect constitutes
+        acceptance of the updated policy.
+      </p>
+
+      <h2>8. Contact Us</h2>
+      <p>If you have any questions or privacy requests regarding PinSaver Video Downloader, please contact us:</p>
+      <ul>
+        <li><strong>Developer:</strong> MdevApp</li>
+        <li><strong>Email:</strong> <a href="mailto:mdevapp.support@gmail.com">mdevapp.support@gmail.com</a></li>
+      </ul>
+    </article>
+
+    <!-- VIETNAMESE VERSION -->
+    <article class="card hidden" id="content-vi">
+      <div class="meta">
+        <span class="pill">MdevApp</span>
+        <span>Ứng dụng: PinSaver Video Downloader</span>
+        <span>Ngày hiệu lực: 26/11/2026</span>
+      </div>
+      <h1>Chính sách bảo mật</h1>
+      <p>
+        Chính sách bảo mật này giải thích cách <strong>MdevApp</strong> ("chúng tôi") xử lý thông tin khi bạn sử dụng ứng dụng
+        di động <strong>PinSaver Video Downloader</strong> ("Ứng dụng"). Chúng tôi cam kết bảo vệ quyền riêng tư của bạn và hạn
+        chế tối đa việc thu thập dữ liệu.
+      </p>
+
+      <div class="callout">
+        <strong>Tóm tắt:</strong> PinSaver Video Downloader không yêu cầu đăng nhập, không thu thập dữ liệu cá nhân lên máy chủ
+        của chúng tôi và lưu media trực tiếp về thiết bị của bạn.
+      </div>
+
+      <h2>1. Thông tin chúng tôi KHÔNG thu thập</h2>
+      <p>Bạn <strong>không</strong> cần đăng ký tài khoản hay đăng nhập để sử dụng Ứng dụng. MdevApp không thu thập, lưu trữ hay bán:</p>
+      <ul>
+        <li>Thông tin định danh cá nhân (họ tên, email, số điện thoại, địa chỉ...);</li>
+        <li>Thông tin đăng nhập hoặc cookie tài khoản mạng xã hội của bạn;</li>
+        <li>Các đường dẫn (URL) bạn dán/chia sẻ hoặc video, hình ảnh bạn tải về (mọi quá trình xử lý đều diễn ra trực tiếp trên thiết bị).</li>
+      </ul>
+
+      <h2>2. Dữ liệu lưu cục bộ trên thiết bị</h2>
+      <p>Để Ứng dụng hoạt động ổn định, một số dữ liệu chỉ được lưu <strong>cục bộ trên máy của bạn</strong> và không bao giờ gửi về máy chủ của MdevApp:</p>
+      <ul>
+        <li><strong>Cài đặt ứng dụng:</strong> Ngôn ngữ hiển thị, chế độ Sáng/Tối/Hệ thống và bộ đếm trạng thái cục bộ.</li>
+        <li><strong>Tệp media đã tải:</strong> Video và ảnh bạn chọn lưu được ghi vào thư viện chuẩn của máy (<code>Movies/PinSaver</code> và <code>Pictures/PinSaver</code>) qua Android MediaStore.</li>
+        <li><strong>Bộ nhớ đệm tạm (Cache):</strong> Ảnh xem trước và dữ liệu tạm trong thư mục cache, bạn có thể xóa bất cứ lúc nào tại <em>Cài đặt &rarr; Xóa bộ nhớ đệm</em>.</li>
+      </ul>
+
+      <h2>3. Quyền thiết bị mà Ứng dụng sử dụng</h2>
+      <ul>
+        <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Dùng để truy xuất đường dẫn công khai bạn cung cấp và tải tệp video/ảnh.</li>
+        <li><code>POST_NOTIFICATIONS</code> (Android 13 trở lên): Quyền tùy chọn để hiển thị thông báo tiến trình và trạng thái tải xong.</li>
+        <li><code>FOREGROUND_SERVICE</code> &amp; <code>FOREGROUND_SERVICE_DATA_SYNC</code>: Giúp quá trình tải tiếp tục ổn định ở chế độ nền khi bạn chuyển ứng dụng hoặc tắt màn hình.</li>
+        <li><code>WRITE_EXTERNAL_STORAGE</code> (chỉ trên Android 9 trở xuống): Cần thiết trên Android cũ để lưu tệp vào thư mục Movies/Pictures.</li>
+      </ul>
+      <p>
+        <strong>Bộ nhớ tạm (Clipboard) &amp; Chia sẻ:</strong> Ứng dụng chỉ đọc clipboard khi bạn chủ động bấm nút <strong>Dán</strong>,
+        và chỉ xử lý văn bản chia sẻ khi bạn chủ động chọn PinSaver trong menu Chia sẻ của Android.
+      </p>
+
+      <h2>4. Mua hàng trong ứng dụng &amp; Dịch vụ bên thứ ba</h2>
+      <p>
+        Nếu bạn đăng ký gói thuê bao <strong>PinSaver PRO</strong>, mọi giao dịch thanh toán được xử lý hoàn toàn bởi
+        <strong>Google Play Billing</strong>. MdevApp không tiếp nhận hay lưu trữ thông tin thẻ thanh toán hoặc tài khoản ngân hàng
+        của bạn; chúng tôi chỉ nhận mã xác nhận trạng thái gói từ Google Play để mở khóa tính năng PRO.
+      </p>
+      <p>
+        Xem chính sách quyền riêng tư của Google tại:
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>.
+      </p>
+      <p>
+        Khi bạn dán liên kết từ một trang web bên thứ ba, thiết bị của bạn kết nối trực tiếp tới máy chủ của trang web đó để tải
+        tệp media. MdevApp không kiểm soát chính sách bảo mật của các trang web bên thứ ba.
+      </p>
+
+      <h2>5. Bảo mật &amp; Xóa dữ liệu</h2>
+      <p>
+        Do MdevApp không lưu dữ liệu cá nhân hay lịch sử tải của bạn trên máy chủ, toàn bộ dữ liệu đều nằm dưới quyền kiểm soát
+        trực tiếp của bạn trên thiết bị. Bạn có thể dọn cache trong <em>Cài đặt</em>, xóa tệp đã tải trong tab <em>Đã tải</em>
+        hoặc gỡ cài đặt ứng dụng để xóa toàn bộ dữ liệu cục bộ.
+      </p>
+
+      <h2>6. Quyền riêng tư của trẻ em</h2>
+      <p>
+        Ứng dụng không hướng đến trẻ em dưới 13 tuổi (hoặc độ tuổi đồng ý số theo quy định địa phương) và chúng tôi không cố ý thu
+        thập dữ liệu cá nhân từ trẻ em.
+      </p>
+
+      <h2>7. Cập nhật Chính sách bảo mật</h2>
+      <p>
+        Chúng tôi có thể cập nhật Chính sách bảo mật này khi cần thiết để phù hợp với phiên bản ứng dụng mới hoặc quy định pháp
+        luật. Ngày hiệu lực mới nhất luôn được hiển thị ở đầu trang này.
+      </p>
+
+      <h2>8. Liên hệ</h2>
+      <p>Mọi thắc mắc hoặc yêu cầu liên quan đến quyền riêng tư, vui lòng liên hệ:</p>
+      <ul>
+        <li><strong>Nhà phát triển:</strong> MdevApp</li>
+        <li><strong>Email:</strong> <a href="mailto:mdevapp.support@gmail.com">mdevapp.support@gmail.com</a></li>
+      </ul>
+    </article>
+
+    <div class="nav-footer">
+      <span>&copy; 2026 MdevApp</span>
+      <span><a href="./terms-of-use.html">Terms of Use / Điều khoản sử dụng &rarr;</a></span>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('content-vi').classList.toggle('hidden', lang !== 'vi');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
